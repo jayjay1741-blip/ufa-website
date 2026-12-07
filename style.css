@@ -40,7 +40,7 @@ img{max-width:100%;}
 .works-row{display:flex;align-items:flex-start;justify-content:flex-end;gap:56px;padding:90px 0;}
 .works-row:first-child{padding-top:56px;}
 .works-row-text{width:260px;flex-shrink:0;display:flex;flex-direction:column;gap:8px;}
-.g-thumb{width:300px;flex-shrink:0;aspect-ratio:5/4;overflow:hidden;background:var(--panel);}
+.g-thumb{width:300px;flex-shrink:0;aspect-ratio:3/2;overflow:hidden;background:var(--panel);}
 
 /* project detail sticky info bar */
 .project-bar{position:sticky;top:64px;z-index:30;width:100%;background:rgba(255,255,255,0.94);backdrop-filter:blur(6px);}
@@ -68,13 +68,13 @@ img{max-width:100%;}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;}
 .about-photo{width:128px;height:128px;object-fit:cover;display:block;}
 .about-name{font-family:'Archivo',sans-serif;font-weight:300;font-size:17px;color:var(--ink);}
-.about-role{font-family:'Noto Sans JP',sans-serif;font-size:12px;color:var(--muted);}
+.about-role{font-family:'Noto Sans JP',sans-serif;font-size:12px;color:#6B675C;}
 .about-row{display:flex;gap:16px;font-family:'Noto Sans JP',sans-serif;font-size:13.5px;color:var(--sub);}
-.about-year{flex-shrink:0;color:var(--muted);}
+.about-year{flex-shrink:0;color:#6B675C;}
 .about-label{font-family:'Archivo',sans-serif;font-weight:600;font-size:11px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;}
 .award-item{display:flex;flex-direction:column;gap:3px;color:var(--sub);}
 .award-item:hover{color:var(--ink);}
-.award-sub{color:var(--muted);font-size:12.5px;}
+.award-sub{color:#6B675C;font-size:12.5px;}
 
 /* contact */
 .field label{font-family:'Archivo',sans-serif;font-weight:600;font-size:11px;letter-spacing:.06em;color:var(--muted);}
